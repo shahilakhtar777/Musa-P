@@ -106,30 +106,33 @@ nav{
 }
 
 .dropdown{
-    z-index: 100;
-    position: absolute;
+    position: fixed;
     top: 0;
-    transform: translateY(-500px);
+    left: 0;
     width: 100%;
-    height: auto;
-    backdrop-filter: brightness(40%) blur(3px);
-    transition: 0.2s linear;
+    background: rgba(0,0,0,0.9);
+    transform: translateY(-500px);
+    transition: 0.3s ease;
+    z-index: 999;
 }
 
-.dropdown .links a {
-    color: white;
-    font-color: white;
+.dropdown .links{
     display: flex;
-    text-decoration: none;
-    justify-content: center;
-    padding: 15px 0;
+    flex-direction: column;
     align-items: center;
-    transition: 0.2s linear;
+    padding: 20px 0;
+}
+
+.dropdown .links a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    width: 100%;
+    text-align: center;
 }
 
 .dropdown .links a:hover{
-    background-color: rgb(109,67,0);
-
+    background: rgb(109,67,0);
 }
 
 section{
@@ -307,9 +310,15 @@ section{
         font-size: 1.5rem;
     }
 
+    .cancel{
+        color: white;
+    }
+
     .main-container .image{
         width: 80%;
         margin-bottom: 0px;
     }
+
+
  }
 
